@@ -1,0 +1,527 @@
+* {
+  box-sizing: border-box;
+    margin: 0;
+  padding: 0;
+}
+
+
+body{
+     font-family: "Roboto Flex", sans-serif;
+     background-color: #080707;
+     
+}
+
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;   
+  overflow-y: auto;    
+}
+
+
+.navbar{
+    background-color: black;
+    width: auto;
+    height: auto;
+    align-items: center;
+    display: flex;
+    padding: 10px;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.arrow{
+    width: 20px;
+    height: 20px;
+    
+    
+}
+.link{
+   display: flex;
+   margin-left: 20%;
+}
+.link1{
+    display: flex;
+    margin-top: 10px;
+    gap: 40px;  
+    font-size: 20px;  
+}
+.link2{
+        margin: 12px 50px;
+       
+        
+}
+.logo{
+    height: 70px;
+    width: auto;
+    margin-left: 50px;
+}
+ .anchor1{
+            border: 1px solid white;
+            padding: 20px;
+            border-radius: 40px;
+            
+}
+ .anchor2{
+            background-color: red;
+            padding: 20px;
+            border-radius: 40px;
+            margin-left: 25px;
+            
+            
+}
+.page-links{
+    padding: 10px 5px 5px 5px;
+}
+.page-links:hover{
+    background-color: white;
+    color: #000;
+    border-radius: 30px;
+   
+
+}
+.slide{
+    display: flex;
+
+}
+.slide img{
+    width: 100%; 
+    
+
+}
+.hero-section1{
+    
+    color: white;
+    width: 100%;
+    text-align: center;
+    font-size: 50px;
+    padding-top: 50px;
+    padding-bottom: 100px;
+    
+}
+.hero-section1 img{
+    
+    margin-top: 10px;
+}
+.hero-section1 p{
+    display: inline;
+}
+.hero-para{
+    font-size: 15px;
+    color: rgb(173, 173, 173);
+}
+.hero-content-imgs{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    margin-left: auto;
+    text-align: center;
+}
+.hero-imgs img{
+    background-color: white;
+    width: 250px;
+    height: 140px;
+    
+}
+.hero-imgs{
+    height: auto;
+    width: 250px;
+}
+.hero-imgs a{
+    font-size: 20px;
+    
+    border: 1px solid whitesmoke;
+    border-radius: 30px;
+    padding: 15px 50px 15px 50px;
+    
+   
+}
+.hero-imgs a:hover{
+    background-color: white;
+    color: black;
+}
+.branch-section-1{
+    background-color: #242323;
+    text-align: center;
+    padding-top: 50px;
+    position: relative;
+    background-image: url(imgs/sss.webp);
+
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: cover;
+    padding-bottom: 100px;
+}
+
+
+
+.bg-wallpaper{
+    position: absolute;
+    z-index: -1;
+    left: 0;
+    
+}
+
+.text h2,.aa{
+  font-family: "Spectral", serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 60px;
+  color: #ffffff;
+  
+    
+}
+.text img{
+    width: 400px;
+}
+.sub-div{
+    display: flex;
+    margin-top: 60px;
+    
+}
+.sec-sub-div {
+    width: 50%;
+    
+}
+.sec-sub-div-a{
+    width: 50%;
+    text-align: left;
+    position: relative;
+    left: 80px;
+    
+}
+.branch{
+    width: 500px;
+}
+.sandp{
+    width: 200px;
+    margin-top: 10px;
+}
+.sec-sub-div-a h4{
+    color: red;
+    font-size: 20px;
+    font-weight: 100;
+    letter-spacing: 5px;
+}
+.sec-sub-div-a .para{
+    display: inline;
+    color: #ffffff;  
+    font-size: 45px;        
+}
+.para2{
+    color: rgb(173, 173, 173);
+    letter-spacing: 1px;
+    font-size: larger;
+    margin-bottom: 10px;
+}
+.sec-sub-div-a a{
+    border: 1px solid white;
+    position: relative;
+    top: 90px;
+    padding: 20px 50px 20px 50px;
+    border-radius: 40px;
+}
+.sec-sub-div-a a:hover{
+    background-color: #ffffff;
+    color: red;
+}
+.sec-sub-div-a a i{
+    background-color: rgb(255, 0, 0);
+    padding: 5px 25px;
+    border-radius: 50px;
+
+}
+.branch-section-2{
+    text-align: center;
+    padding-top: 50px;
+    position: relative;
+    background-image: url(imgs/pp.webp);
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: cover;
+    padding-bottom: 100px;
+    width: 100%;
+    margin-top: 30px;
+    padding-bottom: 50px;
+    
+}
+.main-div-2{
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      
+}
+
+
+.branch-img1{
+    background-image: url(imgs/branch-1.webp);
+    width: 350px;
+    height: 250px;
+    background-size: cover;
+}
+.branch-img2{
+    background-image: url(imgs/branch-2.webp);
+    width: 350px;
+    height: 250px;
+    background-size: cover;
+}
+.branch-img3{
+    background-image: url(imgs/branch-3.webp);
+    width: 350px;
+    height: 250px;
+    background-size: cover;
+}
+.branch-img4{
+    background-image: url(imgs/branch-4.webp);
+    width: 350px;
+    height: 250px;
+    background-size: cover;
+}
+.branch-img5{
+    background-image: url(imgs/branch-5.webp);
+    width: 350px;
+    height: 250px;
+    background-size: cover;
+}
+.branch-img6{
+    background-image: url(imgs/branch-6.webp);
+    width: 350px;
+    height: 250px;
+    background-size: cover;
+}
+.branch-img7{
+    background-image: url(imgs/branch-7.webp);
+    width: 350px;
+    height: 250px;
+    background-size: cover;
+}
+.branch-img8{
+    background-image: url(imgs/branch-8.webp);
+    width: 350px;
+    height: 250px;
+    background-size: cover;
+}
+.branch-img9{
+    background-image: url(imgs/branch-9.webp);
+    width: 350px;
+    height: 250px;
+    background-size: cover;
+}
+.sec-sub-div-b{
+    width: 350px;
+    height: auto;
+    margin-top: 150px;
+}
+.sec-sub-div-b h4{
+    color: red;
+    font-size: 15px;
+    font-weight: 100;
+    letter-spacing: 5px;
+    margin-top: 10px;
+}
+.sec-para{
+    
+    color: #ffffff;  
+    font-size: 30px;        
+}
+.sec-para2{
+    color: rgb(173, 173, 173);
+    letter-spacing: 1px;
+    font-size: larger;
+    margin-bottom: 10px;
+}
+.sec-sub-div-b a{
+    border: 1px solid white;
+    position: relative;
+    top: 90px;
+    padding: 20px 50px 20px 50px;
+    border-radius: 40px;
+}
+.sec-sub-div-b a:hover{
+    background-color: #ffffff;
+    color: red;
+}
+.sec-sub-div-b a i{
+    background-color: rgb(255, 0, 0);
+    padding: 5px 25px;
+    border-radius: 50px;
+
+}
+.branch-section-3 {
+    background-color: #242323;
+    text-align: center;
+    padding-top: 50px;
+    position: relative;
+    background-image: url(imgs/sss.webp);
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: cover;
+    padding-bottom: 100px;
+    margin-top: 100px;
+}
+
+.sub-div-3{
+    display: flex;
+    margin-top: 60px;
+
+    
+}
+.branch3{
+    width: 650px;
+    height: 400px;
+    
+}
+
+.sec-sub-div-c h4 {
+    color: red;
+    font-size: 30px;
+    font-weight: 100;
+    letter-spacing: 5px;
+}
+.sandp2 {
+    width: 300px;
+    margin-top: 10px;
+}
+ .third-para {
+    color: #ffffff;
+    font-size: 50px;
+}
+.third-para2 {
+    color: rgb(173, 173, 173);
+    letter-spacing: 1px;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.sec-sub-div-c a {
+    border: 1px solid white;
+    background-color: green;
+    position: relative;
+    top: 80px;
+    padding: 20px 50px 20px 50px;
+    border-radius: 40px;
+}
+.sec-sub-div-c a:hover{
+    background-color: #242323;
+}
+.sec-sub-div-c a i {
+    
+    padding: 5px 25px;
+    
+
+}
+.main-div-4{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+.sub-div-4{
+    width: 400px;
+    height: 300px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 5px;
+    text-align: center;
+    padding: 50px;
+
+    
+}
+.branch-section-4{
+    text-align: center;
+    
+}
+.sub-div-4 i{
+    background-color: #24232336;
+    padding: 15px;
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+    justify-content: center;
+}
+.sub-div-4 p{
+    color: red;
+    font-weight: 200;
+    font-size: small;
+    letter-spacing: 5px;
+    margin-top: 10px;
+}
+.sub-div-4 h2{
+    margin-top: 30px;
+}
+.last-main-div{
+    display: flex;
+
+}
+.last-sub-div{
+    width: 25%;
+    padding: 50px;
+}
+.last-sub-div p{
+    color: rgb(173, 173, 173);
+}
+.logo2{
+    height: 70px;
+    width: auto;
+    
+}
+.last-sub-div h2,h3{
+    color: #ffffff;
+    margin: 10px 0px 10px 0px;
+}
+.ply {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  padding: 10px 15px;
+  color: #fff;
+  font-family: "Open Sans", sans-serif;
+  width: fit-content;
+  margin: 10px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.ply:hover {
+  background: #545454;
+  
+}
+
+.ply i {
+  font-size: 30px;
+}
+
+.ply p {
+  font-size: 12px;
+  margin: 0;
+  line-height: 1;
+}
+
+.ply h3 {
+  font-size: 18px;
+  margin: 0;
+  font-weight: 600;
+}
+.icon{
+    font-size: 40px;
+    margin-bottom: 20px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+footer{
+    display: flex;
+    padding: 40px;
+    background-color: #242323;
+    color: #ffffff;
+    justify-content: space-between;
+}
+
+
+
+
+
